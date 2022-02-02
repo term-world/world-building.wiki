@@ -19,6 +19,17 @@
 * The outcome (final product) introduced at beginning of week
 * Focus of week is activity, not lecture or necessarily guided activity
 
+### Sequencing
+
+The below table relies on lab being in the Thursday time slot.
+
+|Day of week |Outcome  |
+|:-----------|:--------|
+|Monday      |Introduction of deliverable; requirements gathering |
+|Wednesday   |Continued work time |
+|Thursday    |Lab; go over the basic implementation, require students to propose individual or group improvements (making "models")|
+|Friday      |Testing day; students must run naive test cases, write technical reports to contribute "models" to model directory|
+
 ## Semester time concerns
 
 * A semester is 15 weeks
