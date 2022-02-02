@@ -1,4 +1,4 @@
-# Pedagogical structure
+## Pedagogical structure
 
 * Configuration
   * 1 week
@@ -12,6 +12,12 @@
   * 2 week
 * Objects
   * 3 week
+
+### Additional "squishy" conerns
+
+* Lab day is variable (could be any)
+* The outcome (final product) introduced at beginning of week
+* Focus of week is activity, not lecture or necessarily guided activity
 
 ## Semester time concerns
 
