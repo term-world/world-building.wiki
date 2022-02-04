@@ -12,7 +12,7 @@ By the end of the week the student...
 
 ## End-of-Week Terminal World Student Deliverable
 
-### `door_key` & `mail_slot`
+Week 0 would have two student deliverables: a `door_key` & `mail_slot`.
 
 As previously discussed, there will need to be an `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `home`) via the creation of an SSH key before being able to leave the `home` and engage with the greater Terminal World.
 
