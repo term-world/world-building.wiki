@@ -1,5 +1,3 @@
-# Week 0 - CONFIG/ONBOARDING
-
 ## Instruction Goals
 
 By the end of the week the student...
