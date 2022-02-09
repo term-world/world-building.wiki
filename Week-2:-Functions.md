@@ -19,3 +19,5 @@ Traditionally the instructor has used Fermi problems as the instructive medium t
 ### Following Week Teaser
 
 # Implied Terminal World Constructions/Capabilities
+
+### 
