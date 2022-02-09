@@ -16,6 +16,13 @@ Week 0 would have one main student deliverable: the `door_key`.
 
 As previously discussed, there will need to be an `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `home`) via the creation of an SSH key before being able to leave the `home` and engage with the greater Terminal World.
 
+## Prior Week Recap
+
+Being Week 0, there won't be any recap to required to gain entry to week's content.
+
+## Following Week Teaser
+
+
 
 ## Implied Terminal World Constructions/Capabilities
 
