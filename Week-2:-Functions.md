@@ -20,7 +20,7 @@ There could be a
 
 ### Following Week Teaser
 
-With the focus for the following week being on collaborative `git` commands, students could start to foster a sense of community within their individual `neighborhoods`. One of the smaller activities could be creating neighborhood-specific `community_garden` <MORE TO ADD HERE>
+With the focus for the following week being on collaborative `git` commands, students could start to foster a sense of community within their individual `neighborhoods`. One of the smaller activities could be creating neighborhood-specific `community_garden`...MORE TO ADD HERE
 
 # Implied Terminal World Constructions/Capabilities
 
