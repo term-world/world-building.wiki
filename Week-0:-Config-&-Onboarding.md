@@ -1,4 +1,4 @@
-## Instruction Goals
+# Instruction Goals
 
 By the end of the week the student...
 
@@ -24,15 +24,15 @@ Being Week 0, there won't be any recap to required to gain entry to week's conte
 
 
 
-## Implied Terminal World Constructions/Capabilities
+# Implied Terminal World Constructions/Capabilities
 
-### The student `home`
+## The student `home`
 
 Each and every student will need a `home` that they start in; in terms of navigation, making this the topmost level (`~`) gives the metaphor bonus instructional meaning. This `home` will need to be, at a minimum, equipped with some sort of `door` check that requires the creation of a `door_key` to traverse beyond.
 
 Both an empty and slightly filled out house have been entertained at this point--I'd argue the latter, complete with a handful of rooms to give students a chance to navigate via terminal commands (`cd`, `ls`, `pwd`).
 
-### Interactables (`.py` files)
+## Interactables (`.py` files)
 
 Beyond that, in order to get student buy-in out of the gate, I'd suggest equipping each `home` with various knick-knacks (in the form of `.py` files) that execute entertaining--if trivial--functions to start to encourage the exploration of Terminal World. I.e., an `old_toaster` that when run asks if you'd like to insert a slice of bread `[y/n]` and then counts down before making a randomized sound (think `POP`, `KK-WHRR`, `CH-CH-GRR-GRR-PLOP`) and randomly produces `cold_bread`, `toast`, or `carbon`.
 
