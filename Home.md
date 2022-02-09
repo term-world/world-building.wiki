@@ -6,7 +6,7 @@
   * 1 week
 * Functions
   * 1 week
-* Collaborative Programming
+* Collaborative Computing
   * 1 week
 * Data Structures (incl. `string`s)
   * 3 weeks
