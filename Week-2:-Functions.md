@@ -16,11 +16,11 @@ Traditionally the instructor has used Fermi problems as the instructive medium t
 
 ### Prior Week Recap
 
-There could be a 
+The student will have to create a `code_counter` from nothing in order to even get started on this week's deliverable, reinforcing `touch` and possibly `makedir`; beyond that, the various arithmetic operations that will likely be run by the `code_counter` will be review of basic arithmetic syntax, variable assignment, etc.
 
 ### Following Week Teaser
 
-With the focus for the following week being on collaborative `git` commands, students could start to foster a sense of community within their individual `neighborhoods`. One of the smaller activities could be creating neighborhood-specific `community_garden`...MORE TO ADD HERE
+With the focus for the following week being on collaborative `git` commands, students could start to foster a sense of community within their individual `neighborhoods`. One of the smaller activities could be creating the prototype of a small object that could eventually be placed in a neighborhood-specific `community_garden` (being an auxiliary activity, I wouldn't ask too much of this--this could be nothing more than an object that simply `print` a description when run, like a `birdbath` that `print("A fine place for the local avians to avail themselves of dirt and detritus.")`). Giving the students a small window of time to talk about the different things they'd ultimately like to see together in their garden, or establish a garden theme could help create group buy-in.
 
 # Implied Terminal World Constructions/Capabilities
 
