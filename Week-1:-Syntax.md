@@ -7,7 +7,6 @@ By the end of the week the student...
 - Can successfully implement `input`, `int`, and `print` functions
 - Comfortable using basic arithmetic operations (e.g., `+` or `+=`)
 - Is capable of utilizing pseudocode to conceptualize problems at hand
-- Basic module import, understanding of objects
 
 ## End-of-Week Student Deliverable
 
