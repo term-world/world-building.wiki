@@ -4,8 +4,8 @@
 
 By the end of the week the student...
 
--
--
+- Understands how to create and use a `branch`
+- Can successfully create pull requests within GitHub
 
 ### End-of-Week Student Deliverable
 
