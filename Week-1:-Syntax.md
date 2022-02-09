@@ -9,7 +9,7 @@ By the end of the week the student...
 
 ## End-of-Week Terminal World Student Deliverable
 
-The deliverable for week 1 is the `mailbox`
+The deliverable for week 1 is the `mailbox`.
 
 The `mailbox` will be a mostly constructed object that will need some "tweaks" to fix up and be usable. Ultimately the `mailbox` will serve as the student's primary mode of communication with the greater Terminal World (including communication with other students and the instructor).
 
