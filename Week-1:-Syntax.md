@@ -7,7 +7,7 @@ By the end of the week the student...
 - Comfortable using basic arithmetic operations (e.g., `+` or `+=`)
 - Is capable of utilizing pseudocode to conceptualize problems at hand
 
-## End-of-Week Terminal World Student Deliverable
+## End-of-Week Student Deliverable
 
 The deliverable for week 1 is the `mailbox`.
 
