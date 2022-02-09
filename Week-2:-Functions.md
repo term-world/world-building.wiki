@@ -28,10 +28,10 @@ With the focus for the following week being on collaborative `git` commands, stu
 
 Less a *construction* or *capability* and more of a *characteristic*, in order for students to adequately estimate lines of code for `code_counter`, there has to be a minimal level of obfuscation in the various objects that litter Terminal World. This presumes that we agree pedagogically on a minimization of black-boxery within Terminal World.
 
-### Neighborhoods
+### `neighborhood`
 
 The teaser for next week presumes the existence of an organization for student `houses`; i.e., they're organized into clusters of `neighborhoods` (think table groups). This would provide built-in teams for much of the group work to come.
 
-### Sandbox
+### `sandbox`
 
 Prototyping something to be later implemented into Terminal World proper can take place in each student's `sandbox`--perhaps fittingly placed in each student's `yard`. This space can be a tool for students to further test other implementations of code in the future of their Terminal World journey.
