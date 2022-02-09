@@ -1,4 +1,6 @@
-# Instruction Goals
+# Educational Utility
+
+### Instruction Goals
 
 By the end of the week the student...
 
@@ -10,19 +12,19 @@ By the end of the week the student...
 - Understands how to run a `python` file within the terminal
 - Has successfully utilized `git` commands at least once (`clone`, `add`, `commit`, `push`)
 
+### Prior Week Recap
+
+Being Week 0, there won't be any recap required to gain entry to this week's content.
+
+### Following Week Teaser
+
+Entice students to further explore the actual coded construction of the `objects` within their home--maybe a secret password buried in an `old_toaster` comment to get some sweet, sweet stickers?
+
 ### End-of-Week Student Deliverable
 
 Week 0 would have one main student deliverable: the `door_key`.
 
 As previously discussed, there will need to be an `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `home`) via the creation of an SSH key before being able to leave the `home` and engage with the greater Terminal World.
-
-### Prior Week Recap
-
-Being Week 0, there won't be any recap to required to gain entry to week's content.
-
-### Following Week Teaser
-
-
 
 # Implied Terminal World Constructions/Capabilities
 
