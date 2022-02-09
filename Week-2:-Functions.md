@@ -12,7 +12,7 @@ By the end of the week the student...
 
 The deliverable for this week is the `code_counter`.
 
-Traditionally the instructor has used Fermi problems as the instructive medium to teach functions through. Something that could foster further exploration and engagement with Terminal World while tackling a similar instructive problem would be asking students to estimate the number of lines of code that exist in Terminal World. To really hit home the utility of functions, the problem could be taken a step further and students could be asked: if Terminal World didn't make use of functions, how many more lines of code might there be?
+Traditionally the instructor has used Fermi problems as the instructive medium to teach functions through. Something that could foster further exploration and engagement with Terminal World while tackling a similar instructive problem would be asking students to estimate the number of lines of code that exist in Terminal World. To really hit home the utility of functions, the problem could be taken a step further and students could be asked: if Terminal World didn't make use of functions, how many more lines of code might there be? (Of course this would all be purely estimation, and this point would really need to be hit home before the student begins work--more about the journey than the destination.)
 
 ### Prior Week Recap
 
