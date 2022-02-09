@@ -16,7 +16,7 @@ By the end of the week the student...
 
 Week 0 would have one main student deliverable: the `door_key`. (Or some other metaphor for an SSH key--an `id_card` was also thrown around.)
 
-As previously discussed, there will need to be a `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `house`) via the creation of an SSH key; in order to accomplish any of this, they'll first need to successfully navigate into the house.
+As previously discussed, there will need to be a `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `house`) via the creation of an SSH key; in order to accomplish any of this, they'll first need to successfully navigate into the house to find instructions/tools to create/find/wish `door_key` into existence.
 
 ### Prior Week Recap
 
