@@ -14,9 +14,9 @@ By the end of the week the student...
 
 ### End-of-Week Student Deliverable
 
-Week 0 would have one main student deliverable: the `door_key`.
+Week 0 would have one main student deliverable: the `door_key`. (Or some other metaphor for an SSH key--an `id_card` was also thrown around.)
 
-As previously discussed, there will need to be an `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `home`) via the creation of an SSH key; in order to accomplish any of this, they'll first need to successfully navigate into the house.
+As previously discussed, there will need to be a `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `house`) via the creation of an SSH key; in order to accomplish any of this, they'll first need to successfully navigate into the house.
 
 ### Prior Week Recap
 
@@ -28,12 +28,12 @@ Entice students to further explore the actual coded construction of the `objects
 
 # Implied Terminal World Constructions/Capabilities
 
-### The student `home`
+### The student `house`
 
-Each and every student will need a `home`. Both an empty and slightly filled out house have been entertained at this point--I'd argue the latter, complete with a handful of rooms to give students a chance to navigate via terminal commands (`cd`, `ls`, `pwd`).
+Each and every student will need a `house`. Both an empty and slightly filled out house have been entertained at this point--I'd argue the latter, complete with a handful of rooms to give students a chance to navigate via terminal commands (`cd`, `ls`, `pwd`).
 
 ### Interactables (`.py` files)
 
-Beyond that, in order to get student buy-in out of the gate, I'd suggest equipping each `home` with various knick-knacks (in the form of `.py` files) that execute entertaining--if trivial--functions to start to encourage the exploration of Terminal World. I.e., an `old_toaster` that when run asks if you'd like to insert a slice of bread `[y/n]` and then counts down before making a randomized sound (think `POP`, `KK-WHRR`, `CH-CH-GRR-GRR-PLOP`) and randomly produces `cold_bread`, `toast`, or `carbon`.
+Beyond that, in order to get student buy-in out of the gate, I'd suggest equipping each `house` with various knick-knacks (in the form of `.py` files) that execute entertaining--if trivial--functions to start to encourage the exploration of Terminal World. I.e., an `old_toaster` that when run asks if you'd like to insert a slice of bread `[y/n]` and then counts down before making a randomized sound (think `POP`, `KK-WHRR`, `CH-CH-GRR-GRR-PLOP`) and randomly produces `cold_bread`, `toast`, or `carbon`.
 
-Exploring the `home` and its various `rooms` and `.py` knick-knacks would be an apt replacement for the traditional `mansion`, and amongst the clutter we might place instructions or requisite `tools` to build the `door_key` with. (The latter implies a user inventory system, or at a minimum background checks that necessary `tools` have been collected.)
+Exploring the `house` and its various `rooms` and `.py` knick-knacks would be an apt replacement for the traditional `mansion`, and amongst the clutter we might place instructions or requisite `tools` to build the `door_key` with. (The latter implies a user inventory system, or at a minimum background checks that necessary `tools` have been collected.)
