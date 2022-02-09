@@ -8,12 +8,12 @@
   * 1 week
 * Collaborative Computing
   * 1 week
+* Control Statements
+  * 2 weeks
 * Data Structures (incl. `string`s)
   * 3 weeks
-* Control Statements
-  * 2 week
 * Objects
-  * 3 week
+  * 3 weeks
 
 ### Additional "squishy" conerns
 
