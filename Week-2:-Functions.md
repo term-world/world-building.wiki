@@ -31,3 +31,7 @@ Less a *construction* or *capability* and more of a *characteristic*, in order f
 ### Neighborhoods
 
 The teaser for next week presumes the existence of an organization for student `houses`; i.e., they're organized into clusters of `neighborhoods` (think table groups). This would provide built-in teams for much of the group work to come.
+
+### Sandbox
+
+Prototyping something to be later implemented into Terminal World proper can take place in each student's `sandbox`--perhaps fittingly placed in each student's `yard`. This space can be a tool for students to further test other implementations of code in the future of their Terminal World journey.
