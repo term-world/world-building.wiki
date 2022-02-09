@@ -16,7 +16,7 @@ By the end of the week the student...
 
 Week 0 would have one main student deliverable: the `door_key`.
 
-As previously discussed, there will need to be an `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `home`) via the creation of an SSH key before being able to leave the `home` and engage with the greater Terminal World.
+As previously discussed, there will need to be an `door_key` check wherein students will be required to secure their GitHub accounts (and metaphorically, their `home`) via the creation of an SSH key; in order to accomplish any of this, they'll first need to successfully navigate into the house.
 
 ### Prior Week Recap
 
@@ -30,9 +30,7 @@ Entice students to further explore the actual coded construction of the `objects
 
 ### The student `home`
 
-Each and every student will need a `home` that they start in; in terms of navigation, making this the topmost level (`~`) gives the metaphor bonus instructional meaning. This `home` will need to be, at a minimum, equipped with some sort of `door` check that requires the creation of a `door_key` to traverse beyond.
-
-Both an empty and slightly filled out house have been entertained at this point--I'd argue the latter, complete with a handful of rooms to give students a chance to navigate via terminal commands (`cd`, `ls`, `pwd`).
+Each and every student will need a `home`. Both an empty and slightly filled out house have been entertained at this point--I'd argue the latter, complete with a handful of rooms to give students a chance to navigate via terminal commands (`cd`, `ls`, `pwd`).
 
 ### Interactables (`.py` files)
 
