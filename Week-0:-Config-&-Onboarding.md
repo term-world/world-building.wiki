@@ -20,7 +20,7 @@ As previously discussed, there will need to be an `door_key` check wherein stude
 
 ### Prior Week Recap
 
-Being Week 0, there won't be any recap required to gain entry to this week's content.
+Being Week 0, there won't be any recap required to gain entry to this week's content; that having been said, students *will* need to have access to Jupyter/Discord/Github/etc. to engage in *any* instructional content.
 
 ### Following Week Teaser
 
