@@ -10,7 +10,7 @@ By the end of the week the student...
 - Understands how to run a `python` file within the terminal
 - Has successfully utilized `git` commands at least once (`clone`, `add`, `commit`, `push`)
 
-## End-of-Week Terminal World Student Deliverable
+## End-of-Week Student Deliverable
 
 Week 0 would have one main student deliverable: the `door_key`.
 
