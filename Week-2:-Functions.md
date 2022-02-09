@@ -26,7 +26,7 @@ With the focus for the following week being on collaborative `git` commands, stu
 
 ### Obfuscation--or the lack thereof
 
-In order for students to adequately estimate lines of code for `code_counter`, there has to be a minimal level of obfuscation in the various objects that litter Terminal World. This presumes that we agree pedagogically on a minimization of black-boxery within Terminal World.
+Less a *construction* or *capability* and more of a *characteristic*, in order for students to adequately estimate lines of code for `code_counter`, there has to be a minimal level of obfuscation in the various objects that litter Terminal World. This presumes that we agree pedagogically on a minimization of black-boxery within Terminal World.
 
 ### Neighborhoods
 
