@@ -30,7 +30,7 @@ elif combination_code >= 9:
     door_unlocked = False
 elif combination_code == 6 or combination_code == 8:
     door_unlocked = False
-elif combination_code != 5
+elif combination_code != 5:
     door_unlocked = True
 ```
 
