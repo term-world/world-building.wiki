@@ -25,7 +25,7 @@ Recap is more or less "baked in" for this week; student will have to be comforta
 
 ### Following Week Teaser
 
-One of the objects being fixed ought to be something that's relatively intensive in terms of lines of code *and* could be easily and intuitively condensed through the use of functions to serve as a foundation for one of next week's instructional activities.
+One of the objects being fixed ought to be something that's relatively intensive in terms of lines of code *and* could be easily and intuitively condensed through the use of functions; rewriting the code to be function-friendly could be one of next week's activities, or it could serve as a recap the following week (i.e., the prior week recap at the start of Week 3)
 
 # Implied Terminal World Constructions/Capabilities
 
