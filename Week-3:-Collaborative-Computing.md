@@ -11,7 +11,9 @@ By the end of the week the student...
 
 ### End-of-Week Student Deliverable
 
-Week 3 will have students collaboratively creating `neighborhood` websites. Specifically, these websites will serve only three functions initially: they will identify the neighborhood name, give a simple group values statement for their neighborhood (e.g., "Here in Emerald Hills we value integrity and going really fast above all else") and contain a mini showcase of the different features they've constructed in their `community_garden`. These features should already be prototyped in each group member's sandbox from last week's work; they should only have to replicate the feature within the `community_garden`, then find an Internet-sourced image to represent the feature on the neighborhood website. None of these asks should be particularly burdensome if group members have been keeping up with weekly workload, allowing most of the week's time to be dedicated to navigating GitHub collaboration.
+Week 3 will have students collaboratively creating `neighborhood` websites.
+
+Specifically, these websites will serve only three functions initially: they will identify the neighborhood name, give a simple group values statement for their neighborhood (e.g., "Here in Emerald Hills we value integrity and going really fast above all else") and contain a mini showcase of the different features they've constructed in their `community_garden`. These features should already be prototyped in each group member's sandbox from last week's work; they should only have to replicate the feature within the `community_garden`, then find an Internet-sourced image to represent the feature on the neighborhood website. None of these asks should be particularly burdensome if group members have been keeping up with weekly workload, allowing most of the week's time to be dedicated to navigating GitHub collaboration.
 
 ### Prior Week Recap
 
