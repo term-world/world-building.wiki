@@ -36,7 +36,7 @@ elif combination_code != 5:
     door_unlocked = True
 ```
 
-Ideally at this point group websites showcasing the features found within their `community_garden` are already up; bait students to rise to the challenge of intuiting the solution to the `if_statement` puzzle by informing them that nobody else in Terminal World can see the fruits of their labors in (digital) person without having unlocked their respective `community_garden`!
+Ideally at this point group websites showcasing the features found within their `community_garden` are already up; bait students to rise to the challenge of intuiting the solution to the `if_statement` puzzle by informing them that nobody else in Terminal World can see the fruits of their labors in (digital) person without having unlocked their respective `community_garden`! (As an added bonus, this puzzle might be a good introduction to the utility of Google & Stack Overflow.)
 
 # Implied Terminal World Constructions/Capabilities
 
