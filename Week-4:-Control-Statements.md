@@ -26,6 +26,6 @@ This week's work ultimately culminates in a class-wide vote on the official `rps
 
 # Implied Terminal World Constructions/Capabilities
 
-### Globally-shared Infrastructure
+### Globally-shared infrastructure
 
 Again, more of a *characteristic* than anything--and essentially implied up to this point--Terminal World is made up of globally-shared infrastructure, with instances of more privately-owned infrastructure (e.g., the student `house`) contained within. Creating the `rps_stadium` would be one of the first times that students would have a hand in creating anything lasting in Terminal World outside of the `house` or even `neighborhood`. 
