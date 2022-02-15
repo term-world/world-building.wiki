@@ -41,3 +41,7 @@ Ideally at this point group websites showcasing the features found within their 
 ### Group-level `sandbox` via the `neighborhood_shed`
 
 As groups start to work more collaboratively on various objects and projects, having a shared space to tinker together might be helpful--enter the `neighborhood_shed`. Think `sandbox` but on a group-wide level.
+
+### Group-level showcase via the `community_garden`
+
+A garden in name only, each `neighborhood` `community_garden` is a space for residents of Terminal World to add in simple `features` and `interactables` in a publicly accessible space. This will essentially be the student's introduction to creating content for the greater Terminal World, albeit in a more contained space.
