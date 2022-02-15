@@ -21,7 +21,7 @@ As a quick entry into this week's work, refer back to Week 1's Teaser, wherein s
 
 ### Following Week Teaser
 
-In preparation for introducing `if` statements and other control structures, sometime near the end of the week a mysterious entity overly concerned with `neighborhood` security has gone through Terminal World and locked up every `community_garden`! This lock will consist of a series of `if` statements and booleans such as `==` and `>`; though students will not have had formal education on what these mean, they will be challenged to look at the series of `if` and `elif` statements to arrive at a value that satisfies the requirements for `combination_code`. For instance:
+In preparation for introducing `if` statements and other control structures, sometime near the end of the week a mysterious entity overly concerned with `neighborhood` security has gone through Terminal World and locked up every `community_garden`! This lock will consist of a series of `if` statements and booleans using comparisons such as `==` and `>`; though students will not have had formal education on what these mean, they will be challenged to look at the series of `if` and `elif` statements to arrive at a value that satisfies the requirements for `combination_code`. For instance:
 
 ```
 combination_code = #Assign your code here (the answer is 7)
