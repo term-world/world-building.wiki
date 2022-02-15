@@ -12,7 +12,7 @@ By the end of the week the student...
 
 ### End-of-Week Student Deliverable
 
-The student's work in Week 4 will culminate in the creation of one of Terminal World's first globally shared features: bread and circuses a la the `rps_stadium`!
+The student's work in Week 4 will culminate in the creation of one of Terminal World's first globally shared features: bread and circuses à la the `rps_stadium`!
 
 The `rps_stadium` will be an arena where contestants are pitted against one another to play rock, paper, scissors (or some other student-created variant of this). Neighborhoods will have to draft up different proposals for the stadium that address how the game is played (do you introduce lizard and Spock?) and how score is kept, and then create a prototype. More likely than not, addressing player choices, response evaluation, and scorekeeping will require the use of `while` loops and control statements. To up the ante and create some neighborhood competition, one prototype could be voted on as being the "official" `rps_stadium` inhabiting TermWorld, while the rest never make it out of their respective `neighborhood_shed`.
 
