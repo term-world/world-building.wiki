@@ -1,3 +1,5 @@
+## GOAL: Weekly content blueprint mapped out by 3/27
+
 ## Governance
 - Neighborhood-specific governance
 - Global governance (comprised of neighborhood "delegates")
@@ -42,7 +44,13 @@
 - Guidelines for what can/cannot exist within TW
 - Inviting students to create beyond bounds of assignment/instruction (within stated limits)
 
-## Final Assignment = Public Works Project `or` Public Goods Project
-
 ## Instruction through videos
 - Guided activities - introduce concepts by "fixing" busted objects (by following along with video content) within the house that are given out weekly
+
+## Notes for OOP Content (Final 3 Weeks' Formal Instruction):
+- Other packages worth importing outside random? (e.g., time, datetime)
+- Week 0: Methods/Packages
+- Week 1: Cracking open existing object
+- Week 2: Create own unique object (from scratch) - invite possibility to integrate outside libraries
+
+## Final Assignment = Public Works Project `or` Public Goods Project
