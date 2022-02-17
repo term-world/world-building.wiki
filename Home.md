@@ -9,7 +9,7 @@
 * Collaborative Computing
   * 1 week
 * Control Statements
-  * 2 weeks
+  * 1 week
 * Data Structures (incl. `string`s)
   * 3 weeks
 * Objects
