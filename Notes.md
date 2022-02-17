@@ -1,0 +1,47 @@
+## Governance
+- Neighborhood-specific governance
+- Global governance (comprised of neighborhood "delegates")
+- Student-generated proposals
+- Potential for limited groups/trusts across neighborhoods
+
+## Economy
+- Crypto-based (ChompChange)
+- Assignment submission results in a crypto payout (proportional to contribution)
+- Greater payout for submissions that ultimately get committed to `main`
+- Selling TW goods you've created (e.g., microwave)
+- Possible Currency Expenditures:
+  - Tipping (TL)
+  - Vending Machines
+  - IM'ing
+  - Student-to-student transactions
+  - GitHub stickers / trinkets / real-world goodies
+  - Radio content
+  - Housing goods/furniture; renovations; generated art
+- HARD restriction on RMT between students
+- Possibility for trading of real-world goods with professor?
+
+## Infrastructure Possibilities
+- Plumbing
+- Electrical
+- Transportation
+
+## Weather
+- Implementation with webpage (`community_garden`)
+
+## "Breakability" (tie back to economy?)
+
+## Post System
+- Messaging (user-to-user)
+- Global Messaging
+
+## Perpetuity
+- Terminal World perpetuating beyond a single semester
+- Inviting opportunities for involvement beyond CMPSC100
+
+## Compliance
+- Guidelines for what can/cannot exist within TW
+- Inviting students to create beyond bounds of assignment/instruction (within stated limits)
+
+## Final Assignment = Public Works Project `or` Public Goods Project
+
+## Framing content as one week's content 
