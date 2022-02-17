@@ -47,6 +47,9 @@
 ## Instruction through videos
 - Guided activities - introduce concepts by "fixing" busted objects (by following along with video content) within the house that are given out weekly
 
+## Notes for Strings Content
+- Be sure to incorporate file reading
+
 ## Notes for OOP Content (Final 3 Weeks' Formal Instruction):
 - Other packages worth importing outside random? (e.g., time, datetime)
 - Week 0: Methods/Packages
