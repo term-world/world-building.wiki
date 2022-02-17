@@ -43,3 +43,6 @@
 - Inviting students to create beyond bounds of assignment/instruction (within stated limits)
 
 ## Final Assignment = Public Works Project `or` Public Goods Project
+
+## Instruction through videos
+- Guided activities - introduce concepts by "fixing" busted objects (by following along with video content) within the house that are given out weekly
