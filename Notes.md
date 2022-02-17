@@ -43,5 +43,3 @@
 - Inviting students to create beyond bounds of assignment/instruction (within stated limits)
 
 ## Final Assignment = Public Works Project `or` Public Goods Project
-
-## Framing content as one week's content 
