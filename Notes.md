@@ -51,6 +51,6 @@
 - Other packages worth importing outside random? (e.g., time, datetime)
 - Week 0: Methods/Packages
 - Week 1: Cracking open existing object
-- Week 2: Create own unique object (from scratch) - invite possibility to integrate outside libraries
+- Week 2: Create own unique object (from scratch) - invite possibility to integrate outside libraries; also introduce Inheritance
 
 ## Final Assignment = Public Works Project `or` Public Goods Project
