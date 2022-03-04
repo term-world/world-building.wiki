@@ -5,7 +5,7 @@
 By the end of the week the student...
 
 - Understands how a dictionary is a data structure, and its similarities/differences with lists and strings
-- Can accurately identify keys and values
+- Can accurately identify keys and values and can articulate their relationship
 - Is capable of leveraging previously introduced functions and methods to work with dictionaries
 
 ### End-of-Week Student Deliverable
