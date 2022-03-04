@@ -18,7 +18,7 @@ Leveraging the `vote_counter` that will constitute the recap for last week's con
 
 The first activity of the week will challenge students to think about possible ways that elections might shake out, and how they might want to evaluate their own neighborhood election. They'll be encouraged to finish implementing a half-built `vote_counter` that already iterates through a list of `votes`...they just need to tack on a series of `if` statements that evaluate the results of the vote counter, and take into consideration such questions as: 1) Will it simply be the person with the most votes who wins? 2) Will the winner be required to attain a certain percentage of votes? 3) Will each voter be allowed to vote for just one candidate, or multiple, and if the latter will those choices be ranked and weighted?
 
-The `vote_counter` should ultimately be equipped to handle inputs that can change the answers to at least the first two questions and evaluate sample votes accordingly, so each neighborhood can see how different sample ballots might shake out before ultimately landing on a single unanimously agreed-upon election approach for the end-of-week delegate election.
+The `vote_counter` should ultimately be equipped to handle inputs that can change the answers to at least the first two questions and evaluate sample votes accordingly, so each neighborhood can see how different sample ballots might shake out; ultimately the counter should be hard-coded to calculate results in a single unanimously agreed-upon approach for the end-of-week delegate election, early in the week it's designed to just model possible election styles to inform group decision-making.
 
 ### Following Week Teaser
 
