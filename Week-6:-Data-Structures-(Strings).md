@@ -1,6 +1,6 @@
 # Educational Utility
 
-### Instructional Goals
+### Instruction Goals
 
 By the end of the week the student...
 
