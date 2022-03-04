@@ -16,7 +16,7 @@ This week will focus on students making contributions to Terminal World's `archi
 Neighborhoods will be provided with a variety of options for how to contribute and will select a couple (or more if they're feeling *spicy*) for how their neighborhood will help contribute to a digital wellspring of written knowledge and entertainment. Such choices might include:
 
 - The creation of digital Mad Libs that leverage the `.replace()` method of strings to entertain users
-- Implementation of a primitive `search` tool that can search pre-existing written texts for specific words to aid `archives` usability (leveraging `count()`
+- Implementation of a primitive `search` tool that can search pre-existing written texts for specific words to aid `archives` usability (leveraging `count()`)
 - The creation of a tool that can fix a series of "corrupted" texts that have been filled with nonsense information (such as a bunch of `$` `%` and `^` symbols that interrupt readability)
 - The `archives` could store instructional documentation on how to utilize strings in code, and groups might opt to contribute to that by performing some online investigation of their own (a slightly different task rather than directly implementing them)
 - There are doubtless myriad ways in which the string methods can be utilized to create/edit documents--this *might* be a good time to encourage students to engage creatively with the ask and generate their own ways to contribute
