@@ -4,7 +4,7 @@
 
 By the end of the week the student...
 
--
+- Understands how a string is both similar to and different from lists
 -
 
 ### End-of-Week Student Deliverable
