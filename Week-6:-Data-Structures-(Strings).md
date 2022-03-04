@@ -29,7 +29,7 @@ Given the relationship between strings and lists and their many similarities, mu
 
 ### Following Week Teaser
 
-The content for this week already has the potential to be pretty wildly varied and may have some students biting off more than what would generally be digestible anyways--I'd argue that the end of this week ought to be a re-grouping moment and ascertain that all neighborhoods are where they need to be in terms of keeping up with course content. Introducing dictionaries on top of this week's workload (even in teaser form) might be a stretch.
+The content for this week already has the potential to be pretty wildly varied and may have some students biting off more than what would generally be digestible anyways--I'd argue that the end of this week ought to be a re-grouping moment and ascertain that all neighborhoods are where they need to be in terms of keeping up with course content. Introducing dictionaries on top of this week's workload (even in teaser form) might be a stretch. That having been said, the branching nature of this week's content could be a good time to introduce Terminal World currency, paying out neighborhoods based on the quantity/quality of their contributions--something that would be referenced in the following week's activities.
 
 # Implied Terminal World Constructions/Capabilities
 
