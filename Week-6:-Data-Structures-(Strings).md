@@ -7,15 +7,32 @@ By the end of the week the student...
 - Understands how a string is both similar to and different from lists
 - Can utilize such methods of strings as `.lower()`, `.upper()`, `.count()`, `.endswith()`, `.startswith()`, `.replace()`, `.split()`, & `.join()` to manipulate and leverage the different properties of strings
 - Is capable of articulating what is meant by "string immutability" and can leverage this property in code
+- Understands the relationship between a character and its ordinal value, and can use `chr()` and `ord()` functions to leverage this relationship in code
 
 ### End-of-Week Student Deliverable
 
-Week 6 will culminate in 
+This week will focus on students making contributions to Terminal World's `archives`! (More accurately a library in function, but I wanted to avoid this word given the use of actual libraries in code.)
+
+Neighborhoods will be provided with a variety of options for how to contribute and will select a couple (or more if they're feeling *spicy*) for how their neighborhood will help contribute to a digital wellspring of written knowledge and entertainment. Such choices might include:
+
+- The creation of digital Mad Libs that leverage the `.replace()` method of strings to entertain users
+- Implementation of a primitive `search` tool that can search pre-existing written texts for specific words to aid `archives` usability
+- The creation of a tool that can fix a series of "corrupted" texts that have been filled with nonsense information (such as a bunch of `$` `%` and `^` symbols that interrupt readability)
+- The `archives` could store instructional documentation on how to utilize strings in code, and groups might opt to contribute to that by performing some online investigation of their own (a slightly different task rather than directly implementing them)
+- There are doubtless myriad ways in which the string methods can be utilized to create/edit documents--this *might* be a good time to encourage students to engage creatively with the ask and generate their own ways to contribute
+
+Additionally, as a side endeavor to build on the narrative regarding the mysterious individual that's been locking up parts of Terminal World, we might opt to let groups instead choose to spend the week building decryption tools that can decrypt the encoded messages that are beginning to litter Terminal World. (To build on interaction between groups, the ciphers used to decrypt those messages might even be buried in the aforementioned "corrupted" texts. Just spitballin' here.)
 
 ### Prior Week Recap
 
+Given the relationship between strings and lists and their many similarities, much of this week's content should be a built-in review of the ways in which lists (or data structures at large) operate.
+
 ### Following Week Teaser
+
+The content for this week already has the potential to be pretty wildly varied and may have some students biting off more than what would generally be digestible anyways--I'd argue that the end of this week ought to be a re-grouping moment and ascertain that all neighborhoods are where they need to be in terms of keeping up with course content. Introducing dictionaries on top of this week's workload (even in teaser form) might be a stretch.
 
 # Implied Terminal World Constructions/Capabilities
 
-### TW C/C HERE
+### The `archives`
+
+At this point Terminal World doesn't have a lot of *utility* outside of some novelty entertainment value. A possible fringe benefit of setting up the `archives` to be a catch-all knowledge repository is that it can be poised to be a place where added documentation regarding "above-and-beyond" use of various methods, functions, and programming techniques could be added to over time for aspiring students looking to get bonus instructional utility out of Terminal World. Think of it as an earlier implementation of a "demo" repository, conveniently cropping up around the same time that group work is starting to diverge based on creative impulses.
