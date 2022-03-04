@@ -36,3 +36,7 @@ The content for this week already has the potential to be pretty wildly varied a
 ### The `archives`
 
 At this point Terminal World doesn't have a lot of *utility* outside of some novelty entertainment value. A possible fringe benefit of setting up the `archives` to be a catch-all knowledge repository is that it can be poised to be a place where added documentation regarding "above-and-beyond" use of various methods, functions, and programming techniques could be added to (over time) for aspiring students looking to get bonus instructional utility out of Terminal World. Think of it as an earlier implementation of a "demo" repository, conveniently cropping up around the same time that group work is starting to diverge based on creative impulses.
+
+### Economy
+
+Payments to neighborhoods based on the quantity/quality of their contributions will mark the introduction of the Terminal World economy. The Terminal World currency (which will appear in the form of a cryptocurrency) can be used by instructors to reward contributions, and then cashed in by students for a variety of perks. Though very much still in the "brainstorm" stage as far as student uses go, this can essentially function as a bonus carrot on a stick to further incentivize student engagement with the Terminal World platform and adding to its utility.
