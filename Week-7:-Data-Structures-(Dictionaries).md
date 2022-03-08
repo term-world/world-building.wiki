@@ -24,10 +24,14 @@ One might recap the content on strings with yet *another* encrypted message from
 
 ### Following Week Teaser
 
-Next week starts the formal instruction on objects. At this point in order to interact with the economy the students will need some way to check their crypto balances; I'd encourage a small amount of time allotted at the end of the week to briefly peruse as a class the contents of Terminal Town's `term_token_atm` (name still pending) which would likely have a construction not unlike the ol' ChompChange bank of yore. Can students intuit the ways in which classes are like and unlike functions, or how the different objects might interact with each other?
+Next week starts the formal instruction on objects. At this point in order to interact with the economy the students will need some way to check their crypto balances; I'd encourage a small amount of time allotted at the end of the week to briefly peruse as a class the contents of Terminal Town's `term_token_teller` (name still pending) which would likely have a construction not unlike the ol' ChompChange bank of yore. Can students intuit the ways in which classes are like and unlike functions, or how the different objects might interact with each other?
 
 # Implied Terminal World Constructions/Capabilities
 
 ### More Economy: Account Balances
 
-Obviously if you're going to have an economy of some sort, you have to be able to check how big of a piece of the pie any individual has. This is definitely implied in the existence of an economy at all, but each student must be equipped with some means to assess their own economic standing--i.e., an ATM interface of some kind (the likes of which VERY much lends itself to the object instruction to follow).
+Obviously if you're going to have an economy of some sort, you have to be able to check how big of a piece of the pie any individual has. This is definitely implied in the existence of an economy at all, but each student must be equipped with some means to assess their own economic standing--i.e., an ATM interface of some kind (the likes of which VERY much lends itself to the object instruction to follow) for now dubbed the `term_token_teller`.
+
+### The Terribly Cryptic Terminal Criminal
+
+Though very much a presence up to this point, this seemed like as good a juncture as any to formally define the Terribly Cryptic Terminal Criminal. At this point it should be *painfully* clear to students that this weird and mysterious entity isn't going anywhere, as they've been tampering with Terminal World for a few weeks at this point. This entity, through its cryptic messages and equally cryptic goals plays two important functions: 1) it provides a convenient narrative means for instructor tampering with the Terminal World experience, creating curated roadblocks with instructional value; and 2) it introduces a means for relatively "god-like" instructor interference with economy and governance, in case either (potentially volatile) aspect of Terminal World starts to spiral, with a much more compelling narrative behind interference beyond "because the instructor said so".
