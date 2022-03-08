@@ -20,8 +20,14 @@ Finally, groups could create a `storefront` of their own where they leverage dic
 
 ### Prior Week Recap
 
+One might recap the content on strings with yet *another* encrypted message from the Terribly Cryptic Terminal Criminal (that's right, I named him). (As an aside, I promise the presence of this nefarious ne'er-do-well is building to *something*.) Those sweet crypto payments that were promised for the work done last week? Turns out you can only access them *after* unlocking his latest puzzle. Ideally this leverages tools developed by at least one group the prior week, but I suppose this isn't entirely necessary.
+
 ### Following Week Teaser
+
+Next week starts the formal instruction on objects. At this point in order to interact with the economy the students will need some way to check their crypto balances; I'd encourage a small amount of time allotted at the end of the week to briefly peruse as a class the contents of Terminal Town's `term_token_atm` (name still pending) which would likely have a construction not unlike the ol' ChompChange bank of yore. Can students intuit the ways in which classes are like and unlike functions, or how the different objects might interact with each other?
 
 # Implied Terminal World Constructions/Capabilities
 
-### TW C/C HERE
+### More Economy: Account Balances
+
+Obviously if you're going to have an economy of some sort, you have to be able to check how big of a piece of the pie any individual has. This is definitely implied in the existence of an economy at all, but each student must be equipped with some means to assess their own economic standing--i.e., an ATM interface of some kind (the likes of which VERY much lends itself to the object instruction to follow).
