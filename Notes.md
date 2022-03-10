@@ -55,5 +55,9 @@
 - Week 0: Methods/Packages
 - Week 1: Cracking open existing object
 - Week 2: Create own unique object (from scratch) - invite possibility to integrate outside libraries; also introduce Inheritance
+- [0-2] Leverage OOP content to create 3 libraries/modules: economy API, governance API, communication infrastructure--implement and create their own
+- [0] Dig into existing infrastructure/objects--document how it works
+- [1] Create an "add-on" that utilizes `.self` to add utility to existing object
+- [2] Build a new object that uses existing object (e.g., if a vending machine exists, building a unique "can" or "bag" that interfaces with the existing object)
 
 ## Final Assignment = Public Works Project `or` Public Goods Project
