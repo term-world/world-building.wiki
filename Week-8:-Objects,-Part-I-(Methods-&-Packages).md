@@ -1,5 +1,9 @@
 # Educational Utility
 
+### NOTE ON THIS WEEK'S INSTRUCTION
+
+In an attempt to petition students to begin to think about the ways in which computers, coding, and software can have real-world impact, weeks 8-10 will leverage outside texts that demonstrate some of the civic utility of the skills being taught in CS100
+
 ### Instruction Goals
 
 By the end of the week the student...
