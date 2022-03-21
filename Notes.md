@@ -64,7 +64,7 @@
 - [1] Create an "add-on" that utilizes `.self` to add utility to existing object
 - [2] Build a new object that uses existing object (e.g., if a vending machine exists, building a unique "can" or "bag" that interfaces with the existing object)
 - [0 - 2?] Infrastructure and software - leaning on Ford Report - discussing services and civil projects to springboard into project; potentially leaning on smaller, guided activities to gently onboard OOP alongside thinking about CS applications to economy, governance, communication, infrastructure, etc.
-- [0] Using governance and picking a specific election type as the vehicle for the week's content
+- [0] Using governance and picking a specific election type as the vehicle for the week's content; then voting on how to allocate resources for the culminating project (resources/time with instructor/demos)
 - [1] 
 
 ## Final Assignment = Public Works Project `or` Public Goods Project
