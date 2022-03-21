@@ -1,9 +1,5 @@
 # Educational Utility
 
-### NOTE ON THIS WEEK'S INSTRUCTION
-
-In an attempt to petition students to begin to think about the ways in which computers, coding, and software can have real-world impact, weeks 8-10 will leverage outside texts that demonstrate some of the civic utility of the skills being taught in CS100; specific to week 8 the texts would be focused on **elections**
-
 ### Instruction Goals
 
 By the end of the week the student...
@@ -13,9 +9,11 @@ By the end of the week the student...
 
 ### End-of-Week Student Deliverable
 
-This week culminates in students creating an updated `voting_machine`.
+This week culminates in the creation of the `term_token_teller` (or some other name for a TW ATM).
 
-To arrive at this final destination, neighborhoods will first have to explore different election styles (and possibly present each option to the class); then they'll have to take an object-based approach to coded elections and create the `voting_machine`; finally the week will culminate in a class-wide vote on the allocation of types of resources they'd like to have for the capstone project (between time with instructor, the installation of additional libraries, or the purchase of instructor-provided tech demos).
+Using the existing "ChompChange" activity as a basic framework, creating an interface with the economy.
+
+To start thinking about the culminating project, the balances being manipulated through the ATM will eventually have to be funneled into new accounts that represent the accounts being used to fund the final project.
 
 ### Prior Week Recap
 
@@ -24,9 +22,3 @@ To arrive at this final destination, neighborhoods will first have to explore di
 # Implied Terminal World Constructions/Capabilities
 
 ### TW C/C HERE
-
-# ALTERNATIVE ECONOMY-BASED TAKE
-
-### End-of-Week Student Deliverable
-
-This week culminates in 
