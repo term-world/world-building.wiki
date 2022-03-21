@@ -46,6 +46,7 @@
 
 ## Instruction through videos
 - Guided activities - introduce concepts by "fixing" busted objects (by following along with video content) within the house that are given out weekly
+- Create video content that is directly narratively tied to TW (could be used to integrate Terminal Criminal or other TW characters)
 
 ## Notes for Strings Content
 - Be sure to incorporate file reading
