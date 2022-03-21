@@ -16,6 +16,6 @@ To arrive at this final destination, neighborhoods will first have to explore di
 
 ### Following Week Teaser
 
-# Implied Terminal World COnstructions/Capabilities
+# Implied Terminal World Constructions/Capabilities
 
 ### TW C/C HERE
