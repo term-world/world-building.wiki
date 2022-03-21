@@ -2,7 +2,7 @@
 
 ### NOTE ON THIS WEEK'S INSTRUCTION
 
-In an attempt to petition students to begin to think about the ways in which computers, coding, and software can have real-world impact, weeks 8-10 will leverage outside texts that demonstrate some of the civic utility of the skills being taught in CS100
+In an attempt to petition students to begin to think about the ways in which computers, coding, and software can have real-world impact, weeks 8-10 will leverage outside texts that demonstrate some of the civic utility of the skills being taught in CS100; specific to week 8 the texts would be focused on **elections**
 
 ### Instruction Goals
 
