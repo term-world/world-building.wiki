@@ -59,5 +59,6 @@
 - [0] Dig into existing infrastructure/objects--document how it works
 - [1] Create an "add-on" that utilizes `.self` to add utility to existing object
 - [2] Build a new object that uses existing object (e.g., if a vending machine exists, building a unique "can" or "bag" that interfaces with the existing object)
+- [2] Infrastructure and software - leaning on Ford Report - discussing services and civil projects to springboard into project
 
 ## Final Assignment = Public Works Project `or` Public Goods Project
