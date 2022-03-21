@@ -17,7 +17,7 @@
   - IM'ing
   - Student-to-student transactions
   - GitHub stickers / trinkets / real-world goodies
-  - Radio content
+  - Radio content (on a related note, allowing for student-created advertising)
   - Housing goods/furniture; renovations; generated art
 - HARD restriction on RMT between students
 - Possibility for trading of real-world goods with professor?
