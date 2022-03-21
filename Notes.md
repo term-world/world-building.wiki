@@ -50,6 +50,9 @@
 ## Notes for Strings Content
 - Be sure to incorporate file reading
 
+## "Terminal Criminal"
+- Hiding smaller "inconsistencies" from early on to imply the presence of the TC
+
 ## Notes for OOP Content (Final 3 Weeks' Formal Instruction):
 - Other packages worth importing outside random? (e.g., time, datetime)
 - Week 0: Methods/Packages
