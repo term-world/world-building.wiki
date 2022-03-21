@@ -24,3 +24,9 @@ To arrive at this final destination, neighborhoods will first have to explore di
 # Implied Terminal World Constructions/Capabilities
 
 ### TW C/C HERE
+
+# ALTERNATIVE ECONOMY-BASED TAKE
+
+### End-of-Week Student Deliverable
+
+This week culminates in 
