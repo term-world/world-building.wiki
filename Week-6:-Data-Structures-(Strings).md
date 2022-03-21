@@ -19,6 +19,8 @@ Neighborhoods will be provided with a variety of options for how to contribute a
 - Implementation of a primitive `search` tool that can search pre-existing written texts for specific words to aid `archives` usability (leveraging `count()`)
 - The creation of a tool that can fix a series of "corrupted" texts that have been filled with nonsense information (such as a bunch of `$` `%` and `^` symbols that interrupt readability)
 - The `archives` could store instructional documentation on how to utilize strings in code, and groups might opt to contribute to that by drafting up documentation on string methods, or perhaps performing some online investigation of their own for additional documentation (a slightly different task rather than directly implementing them)
+- Implementation of a "typo fixer" that takes predictable mistakes and utilizes `.replace()` to correct entire texts
+- Performing data analysis on different aspects of Terminal World (governance, "power" infrastructure, etc.)
 - There are doubtless myriad ways in which the string methods can be utilized to create/edit documents--this *might* be a good time to encourage students to engage creatively with the ask and generate their own ways to contribute
 
 Additionally, as a side endeavor to build on the narrative regarding the mysterious individual that's been locking up parts of Terminal World, we might opt to let groups instead choose to spend the week building decryption tools that can decrypt the encoded messages that are beginning to litter Terminal World. (To build on interaction between groups, the ciphers used to decrypt those messages might even be buried in the aforementioned "corrupted" texts. Just spitballin' here.)
