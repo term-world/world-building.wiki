@@ -4,7 +4,8 @@
 
 By the end of the week the student...
 
--
+- Understands the similarity (and differences) between a `class` and a function
+- Can create, import, and use a `class` to engage in object-oriented programming
 
 ### End-of-Week Student Deliverable
 
