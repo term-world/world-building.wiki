@@ -16,6 +16,8 @@ To arrive at this final destination, neighborhoods will first have to explore di
 
 ### Following Week Teaser
 
+Everything about this week is set-up for the next month's worth of content: working on the final culminating project. This project will ask students to contribute meaningfully to Terminal World's infrastructure, either through the construction of a new feature or piece of infrastructure, or the refinement of an existing fixtures in the World.
+
 # Implied Terminal World Constructions/Capabilities
 
 ### Persistence
