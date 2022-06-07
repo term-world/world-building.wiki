@@ -15,6 +15,8 @@ To arrive at this final destination, neighborhoods will first have to explore di
 
 ### Prior Week Recap
 
+The content for this week's instruction is heavily related to the soft introduction to OOP that last week provided; this is more of a continuation of the same topic and wouldn't necessitate a separate, distinct review.
+
 ### Following Week Teaser
 
 Everything about this week is set-up for the next month's worth of content: working on the final culminating project. This project will ask students to contribute meaningfully to Terminal World's infrastructure, either through the construction of a new feature or piece of infrastructure, or the refinement of an existing fixtures in the World.
