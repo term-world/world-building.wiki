@@ -13,7 +13,7 @@
 * Data Structures (incl. `string`s)
   * 3 weeks
 * Objects
-  * 3 weeks
+  * 2 weeks
 
 ### Additional "squishy" conerns
 
