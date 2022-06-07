@@ -18,4 +18,6 @@ To arrive at this final destination, neighborhoods will first have to explore di
 
 # Implied Terminal World Constructions/Capabilities
 
-### TW C/C HERE
+### Persistence
+
+Heavily implied up to this point, the introduction of a final project that will further shape the contents of Terminal World indicates that the World itself ought to persist beyond the semester. Building something that will immediately be torn down thereafter is meaningless, and is a hard sell to maintain student engagement throughout the final third of the course. This will be their chance to shape the World, to build something meaningful to them that can be stuck on the digital fridge for all to see and interact with in following iterations of Terminal World.
