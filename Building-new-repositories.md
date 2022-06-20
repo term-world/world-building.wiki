@@ -24,7 +24,7 @@ Retrieve either of the above through a `wget` command and rename the file.
 3. Our build processes follow GitHub best practices for branch naming and creation. The process for creating a new repository:
 
 - Begin working locally or on `term-hub` in a container
-- When ready to `commit`: navigate to the [term-world]() organization; locate the `New` button
+- When ready to `commit`: navigate to the [term-world](https://github.com/term-world) organization; locate the `New` button
 - Name the repository using appropriate naming prefix protocol:
   - Prefix items affecting the entire "world" `world-`
   - Prefix items living _in_ the world `term-`
