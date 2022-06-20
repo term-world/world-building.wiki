@@ -1,3 +1,7 @@
+## Before building
+
+Before beginning to build new content, please refer to the [Building new repositories](https://github.com/term-world/world-building/wiki/Building-new-repositories) page. Configuration described on this page should exist already if working on extant content.
+
 ## Pedagogical structure
 
 * Configuration
