@@ -5,7 +5,6 @@
 By the end of the week the student...
 
 - Understands what a variable is and how they are used in code
-- Adds on new terminal commands (`touch`, `mkdir`)
 - Can successfully implement `input`, `int`, and `print` functions
 - Comfortable using basic arithmetic operations (e.g., `+` or `+=`)
 - Is capable of utilizing pseudocode to conceptualize problems at hand
