@@ -6,6 +6,12 @@ This page serves as a landing page/checklist for all of the work required to bri
 
 ## Technical
 
+### `TNN`
+
+`Status`: nearing completion
+
+Honestly, we need a better start page.
+
 ### `inventory` system
 
 `Status`: nearing completion
@@ -23,6 +29,8 @@ These items must be of `ItemSpec`, `FixtureSpec`, or `BoxSpec` types. Current in
 ### `marketplace` system
 
 `Status`: not started
+
+Dependent on `inventory`; `chompchange`. System allows users to list items they've created for sale (direct profit via currency). Part terminal service, part VSCode web plugin.
 
 ### `governance` system
 
