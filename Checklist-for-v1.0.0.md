@@ -10,7 +10,15 @@ This page serves as a landing page/checklist for all of the work required to bri
 
 `Status`: nearing completion
 
-The `inventory` system currently provides users the ability to "pick up" (`get`)
+The `inventory` system currently provides users the ability to "pick up" (`get`), "put down" (`drop`), destroy (`remove`; should update to `trash`), and use (`use`) items in `term-world`.
+
+These items must be of `ItemSpec`, `FixtureSpec`, or `BoxSpec` types. Current inventory volume is limited to `10` slots.
+
+#### Wishlist
+
+* volume-expanding bags (i.e. backpacks)
+* presents (`BoxSpec`) which have a random or hidden outcome
+  * users can't know what they'll get until they open it
 
 ### `marketplace` system
 
