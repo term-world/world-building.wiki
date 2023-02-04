@@ -8,15 +8,25 @@ This page serves as a landing page/checklist for all of the work required to bri
 
 ### `inventory` system
 
+`Status`: nearing completion
+
+The `inventory` system currently provides users the ability to "pick up" (`get`)
+
 ### `marketplace` system
 
+`Status`: not started
+
 ### `governance` system
+
+`Status`: proof-of-concept
 
 All class votes need to take place via a student-developed and maintained governance system. There are vestiges of this development spread throughout the current code base, though nothing yet cohesive. This work leverages CouchDB, a noSQL database with arbitrary document-based record creation. This is available at [fauxton.cdr.theterm.world](https://fauxton.cdr.theterm.world). I (@dluman) have forgotten the password.
 
 Again, specific development notes and discussion are housed on a separate wiki page.
 
 ### `chompchange` system
+
+`Status`: not started
 
 `ChompChange` is the cryptocurrency through which students are rewarded for contributions to `term-world`. This is a centralized blockchain, though we should/could be open to others running nodes to validate transactions. This currency structures itself around a model we call "Proof of Labor" which incentivizes regular, moderate `commit`s, rather than single-feature `commit`s which combine _all_ work into one major `push`. 
 
