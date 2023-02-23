@@ -22,3 +22,5 @@ The `marketplace` is a service that interacts with a database (CouchDB) to save,
 ## Alternate methods
 
 There may be a way to use a local `git` repository to do this with an organization-by-organization backup. A database feels a bit too much, but a `git` repository would mean that we'd need to add data structures to allow efficient search. This would also create a potential single point of failure.
+
+I think I've talked myself back into a database.
