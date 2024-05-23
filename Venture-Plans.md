@@ -1,5 +1,5 @@
 # Venture Expansion Planning Space
-### Plans
+### ideas
 
 ## Week 0: Config & Onboarding
 
