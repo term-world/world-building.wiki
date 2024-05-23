@@ -17,8 +17,8 @@
   3. It will maintain a record of all the skills of every student.
 - A full `roadmap` of the `term-world` using spreadsheets
 
-## Week 0: Config & Onboarding
-# Educational Utility
+# Week 0: Config & Onboarding
+## Educational Utility
 
 ### Instruction Goals
 
@@ -46,7 +46,7 @@ Being Week 0, there won't be any recap required to gain entry to this week's con
 
 Entice students to further explore the actual coded construction of the `objects` within their home--maybe a secret password buried in an `old_toaster` comment to get some sweet, sweet stickers?
 
-# Implied Terminal World Constructions/Capabilities
+## Implied Terminal World Constructions/Capabilities
 
 ### The student `house`
 
@@ -57,6 +57,7 @@ Each and every student will need a `house`. Both an empty and slightly filled ou
 Beyond that, in order to get student buy-in out of the gate, I'd suggest equipping each `house` with various knick-knacks (in the form of `.py` files) that execute entertaining--if trivial--functions to start to encourage the exploration of Terminal World. I.e., an `old_toaster` that when run asks if you'd like to insert a slice of bread `[y/n]` and then counts down before making a randomized sound (think `POP`, `KK-WHRR`, `CH-CH-GRR-GRR-PLOP`) and randomly produces `cold_bread`, `toast`, or `carbon`.
 
 Exploring the `house` and its various `rooms` and `.py` knick-knacks would be an apt replacement for the traditional `mansion`, and amongst the clutter we might place instructions or requisite `tools` to build the `door_key` with. (The latter implies a user inventory system, or at a minimum background checks that necessary `tools` have been collected.)
+
 ## Week 1:
 
 ## Week 2:
