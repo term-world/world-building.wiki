@@ -1,7 +1,8 @@
 # Venture Expansion Planning Space
 
 ### Ideas
-- Students can navigate different paths.
+- Students can navigate multiple `roadmaps`.
+- NPC characters that students can interact with, powered by GPT-4.
 - A `skill` feature, with multiple skills, primarily those outlined in the course:
   1. A masked version of the `learning objectives` represented as badges.
   2. Add a feature where students can call upon their skills and monitor their progress.
@@ -14,7 +15,7 @@
   1. Allows students to revisit previous paths that weren't taken to acquire more skills. (This needs further evaluation to determine its viability.)
   2. A form will be constantly updated and sent to the instructor; this process also needs to be automated.
   3. It will maintain a record of all the skills of every student.
-- A full roadmap of the `term-world` using spreadsheets
+- A full `roadmap` of the `term-world` using spreadsheets
 
 ## Week 0: Config & Onboarding
 
