@@ -16,23 +16,6 @@
   2. A form will be constantly updated and sent to the instructor; this process also needs to be automated.
   3. It will maintain a record of all the skills of every student.
 - A full `roadmap` of the `term-world` using spreadsheets
-
-## Week 0: Config & Onboarding
-
-## Week 1:
-
-## Week 2:
-
-## Week 3:
-
-## Week 4:
-
-## Week 5:
-
-## Week 6:
-
-## Week 7:
-
-## Week 8:
-
-## Week 9:
+## Spreadsheet 
+* Planning from 0-9 weeks
+* [Spreadsheet_link](https://docs.google.com/spreadsheets/d/1k6IF-f3Bl5XVYIhK874hDSrXmRcDx2N7KE1eYX_Qg4g/edit#gid=0)
