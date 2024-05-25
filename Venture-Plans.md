@@ -24,6 +24,18 @@
 - Introduce character classes
   1. 5 choices of classes, limited to a certain number of students depending on the class size.
   2. Will bring variety to building parties and teamwork/collaboration during later weeks.
+  3. Examples:
+     - Warrior
+     - Healer
+     - Mage
+     - Hunter
+     - Rogue
+     - DND style?
+       - Paladin
+       - Bard
+       - Druid
+       - Monk
+       - Necromancer
 - Students learn skills based on weekly goals
   1. If 5 skills, could be each general learning objective is a skill (ex. Configuration, Syntax, Functions, etc.)
 - Final project can be personal choice, individual or group project
