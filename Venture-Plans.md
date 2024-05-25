@@ -19,3 +19,14 @@
 ## Spreadsheet 
 * Planning from 0-9 weeks
 * [Spreadsheet_link](https://docs.google.com/spreadsheets/d/1k6IF-f3Bl5XVYIhK874hDSrXmRcDx2N7KE1eYX_Qg4g/edit#gid=0)
+
+### Venture Game Ideas
+- Introduce character classes
+  1. 5 choices of classes, limited to a certain number of students depending on the class size.
+  2. Will bring variety to building parties and teamwork/collaboration during later weeks.
+- Students learn skills based on weekly goals
+  1. If 5 skills, could be each general learning objective is a skill (ex. Configuration, Syntax, Functions, etc.)
+- Final project can be personal choice, individual or group project
+  1. Crafting an object
+  2. Fighting a boss 
+  3. Develop something of their choice
