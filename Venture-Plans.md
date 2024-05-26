@@ -52,7 +52,6 @@
        - Opening a "business" in a town (financial system, a store, etc.)
 - Additional aspects
   1. Side quests/challenges in the form of extra credit opportunities for the main assignments
-  2. 
 
 ### Pedagogical structure example (based on weekly learning objectives from 'topia' assignments)
 ### Week 1: Configuration
@@ -60,7 +59,7 @@
  - navigation commands (ls, cd, etc.)
  - program commands (running python files, gatorgrade)
  - saving, staging changes, push and commit
-Tasks:
+#### Tasks:
  - Set up coding environment
  - Learn how to navigate the coding environment
  - "Customize" student's character/avatar
@@ -68,7 +67,7 @@ Tasks:
  - how to speak python
  - using operators
  - reading python
-Tasks
+#### Tasks
  - Solve coding problems by using operators
  - Learn basic python commands (print, python, etc.)
 ### Week 3: Functions
@@ -76,5 +75,5 @@ Tasks
  - writing comments
  - learning about variables and data types
  - basic program design
-Tasks
+#### Tasks
  - Solve coding problems by writing functions and creating variables
