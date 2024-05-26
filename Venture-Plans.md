@@ -23,6 +23,7 @@
 ### Venture Game Ideas
 - Introduce character classes
   1. 5 choices of classes, limited to a certain number of students depending on the class size.
+     - Ex. if class size is 30 students, only 6 students per character class
   2. Will bring variety to building parties and teamwork/collaboration during later weeks.
   3. Examples:
      - Warrior
@@ -40,5 +41,26 @@
   1. If 5 skills, could be each general learning objective is a skill (ex. Configuration, Syntax, Functions, etc.)
 - Final project can be personal choice, individual or group project
   1. Crafting an object
-  2. Fighting a boss 
+     - Students can craft a special/rare object by going on an adventure to gather resources and writing a program that "creates" the object with the resources (ex. a class and object, a function, etc.)
+  2. Fighting a boss
+     - Students can go on a quest to defeat a boss character by solving complex coding problems provided by the boss
   3. Develop something of their choice
+     - Examples include
+       - Creating an object meant to perform a service for the greater community (transportation, power source)
+       - Opening a "business" in a town (financial system, a store, etc.)
+
+Pedagogical structure example (based on weekly learning objectives from 'topia' assignments)
+Week 1: Configuration
+     - SSH Keys
+     - navigation commands (ls, cd, etc.)
+     - program commands (running python files, gatorgrade)
+     - saving, staging changes, push and commit
+Week 2: Syntax
+     - how to speak python
+     - using operators
+     - reading python
+Week 3: Functions
+     - writing functions
+     - writing comments
+     - learning about variables and data types
+     - basic program design
