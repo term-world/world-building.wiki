@@ -21,6 +21,8 @@
 * [Spreadsheet_link](https://docs.google.com/spreadsheets/d/1k6IF-f3Bl5XVYIhK874hDSrXmRcDx2N7KE1eYX_Qg4g/edit#gid=0)
 
 ### Venture Game Ideas
+- Option for students to create their in-game character/avatar
+  1. Could be a simple text description including physical description, character class, skills, other relevant info.
 - Introduce character classes
   1. 5 choices of classes, limited to a certain number of students depending on the class size.
      - Ex. if class size is 30 students, only 6 students per character class
@@ -48,6 +50,9 @@
      - Examples include
        - Creating an object meant to perform a service for the greater community (transportation, power source)
        - Opening a "business" in a town (financial system, a store, etc.)
+- Additional aspects
+  1. Side quests/challenges in the form of extra credit opportunities for the main assignments
+  2. 
 
 ### Pedagogical structure example (based on weekly learning objectives from 'topia' assignments)
 ### Week 1: Configuration
@@ -55,12 +60,21 @@
  - navigation commands (ls, cd, etc.)
  - program commands (running python files, gatorgrade)
  - saving, staging changes, push and commit
+Tasks:
+ - Set up coding environment
+ - Learn how to navigate the coding environment
+ - "Customize" student's character/avatar
 ### Week 2: Syntax
  - how to speak python
  - using operators
  - reading python
+Tasks
+ - Solve coding problems by using operators
+ - Learn basic python commands (print, python, etc.)
 ### Week 3: Functions
  - writing functions
  - writing comments
  - learning about variables and data types
  - basic program design
+Tasks
+ - Solve coding problems by writing functions and creating variables
