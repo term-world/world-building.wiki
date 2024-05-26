@@ -49,17 +49,17 @@
        - Creating an object meant to perform a service for the greater community (transportation, power source)
        - Opening a "business" in a town (financial system, a store, etc.)
 
-## Pedagogical structure example (based on weekly learning objectives from 'topia' assignments)
-# Week 1: Configuration
+### Pedagogical structure example (based on weekly learning objectives from 'topia' assignments)
+### Week 1: Configuration
  - SSH Keys
  - navigation commands (ls, cd, etc.)
  - program commands (running python files, gatorgrade)
  - saving, staging changes, push and commit
-# Week 2: Syntax
+### Week 2: Syntax
  - how to speak python
  - using operators
  - reading python
-# Week 3: Functions
+### Week 3: Functions
  - writing functions
  - writing comments
  - learning about variables and data types
